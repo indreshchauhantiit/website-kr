@@ -1,0 +1,294 @@
+/* ===================================
+   FAQ SECTION
+=================================== */
+
+.faq-wrapper{
+    width:100%;
+    background:#f6f7fb;
+    padding:90px 20px 40px;
+}
+
+.faq-heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.faq-heading h2{
+    font-size:42px;
+    color:#23234f;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.faq-heading p{
+    color:#666;
+    font-size:16px;
+}
+
+/* ===================================
+   FAQ ACCORDION
+=================================== */
+
+.faq-container{
+    width:100%;
+    max-width:760px;
+    margin:0 auto 70px;
+}
+
+.faq-item{
+    background:#fff;
+    border:1px solid #ececec;
+    border-radius:8px;
+    margin-bottom:14px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.faq-item:hover{
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+
+.faq-question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 22px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    color:#23234f;
+}
+
+.faq-question span:last-child{
+    font-size:22px;
+    color:#666;
+}
+
+.faq-answer{
+    padding:0 22px 20px;
+    color:#666;
+    line-height:1.8;
+    font-size:14px;
+    animation:fade .3s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(-8px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===================================
+   CTA BOX
+=================================== */
+
+.cta-box{
+    max-width:900px;
+    margin:0 auto 80px;
+    padding:45px 30px;
+    border:1px solid #bca7ff;
+    background:#efe8ff;
+    border-radius:12px;
+    text-align:center;
+}
+
+.cta-box h2{
+    font-size:34px;
+    color:#23234f;
+    margin-bottom:12px;
+}
+
+.cta-box p{
+    color:#666;
+    margin-bottom:25px;
+    line-height:1.8;
+}
+
+.cta-box button{
+    background:#4b57ff;
+    color:#fff;
+    border:none;
+    padding:14px 34px;
+    border-radius:8px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cta-box button:hover{
+    background:#3342ff;
+    transform:translateY(-3px);
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+.footer{
+    max-width:1200px;
+    margin:0 auto;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr 1fr 1fr;
+    gap:50px;
+    padding-bottom:40px;
+}
+
+.footer-column h3{
+    color:#23234f;
+    margin-bottom:18px;
+}
+
+.footer-column h4{
+    color:#23234f;
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+.footer-column p,
+.footer-column a{
+    display:block;
+    color:#666;
+    text-decoration:none;
+    margin-bottom:12px;
+    transition:.3s;
+    font-size:15px;
+}
+
+.footer-column a:hover{
+    color:#4b57ff;
+}
+
+.social-title{
+    margin-top:25px;
+}
+
+.social-icons{
+    display:flex;
+    gap:15px;
+}
+
+.social-icons a{
+    width:38px;
+    height:38px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+    font-size:18px;
+}
+
+.social-icons a:hover{
+    background:#4b57ff;
+    color:#fff;
+}
+
+.footer-bottom{
+    border-top:1px solid #ddd;
+    padding:25px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:#777;
+    font-size:14px;
+}
+
+/* ===================================
+   TABLET
+=================================== */
+
+@media(max-width:992px){
+
+.footer-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+}
+
+.footer-bottom{
+    flex-direction:column;
+    gap:12px;
+    text-align:center;
+}
+
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media(max-width:768px){
+
+.faq-heading h2{
+    font-size:34px;
+}
+
+.cta-box{
+    padding:35px 20px;
+}
+
+.cta-box h2{
+    font-size:28px;
+}
+
+.footer-grid{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.social-icons{
+    justify-content:center;
+}
+
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media(max-width:480px){
+
+.faq-wrapper{
+    padding:60px 15px 30px;
+}
+
+.faq-heading h2{
+    font-size:28px;
+}
+
+.faq-question{
+    padding:16px;
+    font-size:14px;
+}
+
+.faq-answer{
+    padding:0 16px 16px;
+}
+
+.cta-box h2{
+    font-size:24px;
+}
+
+.cta-box button{
+    width:100%;
+}
+
+.footer-column h4{
+    margin-top:10px;
+}
+
+.footer-bottom{
+    font-size:13px;
+}
+
+}
